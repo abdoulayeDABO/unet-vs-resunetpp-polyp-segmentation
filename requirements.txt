@@ -1,0 +1,4 @@
+numpy
+pillow
+huggingface_hub
+segmentation-models-pytorch
